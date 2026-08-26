@@ -3,7 +3,7 @@
     <ul>
         <% messages.forEach((message,index) => { %>
     <li><%= message.user %>: <%= message.text %> (<%= message.added %>)</li>
-     <a href="/messages/<%= index%>">open</a>
+     <a href="/messages/<%= message.id%>">open</a>
   
 <% }) %>
 </ul>
